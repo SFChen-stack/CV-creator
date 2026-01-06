@@ -46,7 +46,7 @@ def generate_pdf_with_progress(resume, filename="Resume.pdf"):
         <div class="section">
             <div class="section-title">Summary</div>
             <div class="summary">
-                Passionate UX/UI designer with hands-on experience creating user-centered products.
+                My skills and experiences to show my passion for my jobs.
             </div>
         </div>
         """
