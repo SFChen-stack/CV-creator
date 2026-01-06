@@ -1,0 +1,17 @@
+# Virtual environments
+venv/
+.venv/
+env/
+Lib/
+Scripts/
+include/
+pyvenv.cfg
+
+# python cache
+__pycache__/
+*.pyc
+.env
+
+# local runtimes files
+data/*.db
+instance/*.db
