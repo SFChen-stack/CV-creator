@@ -46,7 +46,7 @@ def generate_pdf_with_progress(resume, filename="Resume.pdf"):
         <div class="section">
             <div class="section-title">Summary</div>
             <div class="summary">
-                My skills and experiences to show my passion for my jobs.
+                
             </div>
         </div>
         """
